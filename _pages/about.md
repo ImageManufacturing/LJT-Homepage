@@ -22,6 +22,7 @@ My research focuses on natural language processing and machine learning. My rese
   - Advisor: Professor Junxian He
 - **B.Eng.**, Shanghai Jiao Tong University, 2020–2024
   - Graduated June 2024
+  - Undergraduate advisor: Professor Junxian He
 
 ## Research Experience
 
