@@ -16,6 +16,7 @@ redirect_from:
   - Advisor: Professor Junxian He
 - **B.Eng.**, Shanghai Jiao Tong University, 2020–2024
   - Graduated June 2024
+  - Undergraduate advisor: Professor Junxian He
 
 ## Research Experience
 
